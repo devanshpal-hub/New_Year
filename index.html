@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#191326">
+    <title>Happy New Year Geetanjali ✨</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+        background: #191326;
+        color: #fffaf5;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        padding: 24px;
+        background:
+          radial-gradient(ellipse at 50% 110%, #71465d55 0, transparent 48%),
+          radial-gradient(ellipse at 8% 12%, #51427544 0, transparent 35%),
+          #191326;
+      }
+
+      .stars,
+      .stars::before,
+      .stars::after {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        content: "";
+        background-image:
+          radial-gradient(1px 1px at 12% 24%, #fff8 99%, transparent),
+          radial-gradient(1px 1px at 76% 18%, #fff9 99%, transparent),
+          radial-gradient(1px 1px at 88% 73%, #fff7 99%, transparent),
+          radial-gradient(1.5px 1.5px at 24% 82%, #fff8 99%, transparent),
+          radial-gradient(1px 1px at 57% 91%, #fff8 99%, transparent),
+          radial-gradient(1px 1px at 43% 11%, #fff7 99%, transparent);
+      }
+
+      .stars::before {
+        transform: translate(18px, 30px) scale(1.2);
+        opacity: 0.45;
+      }
+
+      main {
+        position: relative;
+        width: min(100%, 680px);
+        text-align: center;
+      }
+
+      .eyebrow {
+        margin: 0 0 15px;
+        color: #f2c9b2;
+        font-size: 0.76rem;
+        font-weight: 600;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(2.6rem, 9vw, 5.3rem);
+        font-weight: 400;
+        letter-spacing: -0.055em;
+        line-height: 1.04;
+      }
+
+      h1 span {
+        color: #f0bfae;
+        font-style: italic;
+      }
+
+      .intro {
+        margin: 20px 0 36px;
+        color: #d3cad9;
+        font-size: clamp(0.98rem, 2.5vw, 1.1rem);
+        line-height: 1.7;
+      }
+
+      .message-card {
+        min-height: 188px;
+        display: grid;
+        place-items: center;
+        padding: 30px clamp(22px, 6vw, 58px);
+        border: 1px solid #ffffff24;
+        border-radius: 24px;
+        background: linear-gradient(145deg, #ffffff0d, #ffffff05);
+        box-shadow: 0 24px 80px #08061055, inset 0 1px #ffffff12;
+        backdrop-filter: blur(12px);
+      }
+
+      .message {
+        margin: 0;
+        color: #fff8f1;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(1.25rem, 4vw, 1.8rem);
+        line-height: 1.55;
+        animation: appear 350ms ease both;
+      }
+
+      .message-count {
+        min-height: 1.2em;
+        margin: 18px 0 22px;
+        color: #bcb1c8;
+        font-size: 0.78rem;
+        letter-spacing: 0.08em;
+      }
+
+      .choice-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+        margin: 18px 0 22px;
+      }
+
+      .choice-buttons[hidden] {
+        display: none;
+      }
+
+      #no-button {
+        border: 1px solid #ffffff35;
+        background: #ffffff10;
+        color: #fffaf5;
+        box-shadow: none;
+      }
+
+      #no-button:hover {
+        background: #ffffff1b;
+        box-shadow: 0 8px 24px #ffffff12;
+      }
+
+      button {
+        min-height: 52px;
+        padding: 0 25px;
+        border: 0;
+        border-radius: 999px;
+        background: #f0bfae;
+        color: #281a28;
+        cursor: pointer;
+        font: inherit;
+        font-size: 0.95rem;
+        font-weight: 700;
+        transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+        box-shadow: 0 8px 28px #f0bfae33;
+      }
+
+      button:hover {
+        transform: translateY(-2px);
+        background: #ffd2be;
+        box-shadow: 0 12px 34px #f0bfae44;
+      }
+
+      button:focus-visible {
+        outline: 3px solid #fffaf5;
+        outline-offset: 4px;
+      }
+
+      .signature {
+        margin: 28px 0 0;
+        color: #bcb1c8;
+        font-size: 0.85rem;
+      }
+
+      @keyframes appear {
+        from {
+          opacity: 0;
+          transform: translateY(8px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stars" aria-hidden="true"></div>
+    <main>
+      <p class="eyebrow">A little note for someone special</p>
+      <h1>Happy New Year<br><span>Geetanjali</span></h1>
+      <p class="intro">Six months of friendship, and somehow you already feel like home.</p>
+
+      <section class="message-card" aria-label="New Year wishes">
+        <p class="message" id="message" aria-live="polite">In just six months, you’ve become the most important person in my life—and I’m so grateful for you.</p>
+      </section>
+      <p class="message-count" id="message-count" aria-live="polite">1 of 7</p>
+      <button id="next-message" type="button">A little more ✨</button>
+      <div class="choice-buttons" id="choice-buttons" hidden>
+        <button id="yes-button" type="button">Yes 💛</button>
+        <button id="no-button" type="button">No</button>
+      </div>
+      <p class="signature">Here’s to more memories together in the year ahead.</p>
+    </main>
+
+    <script>
+      const messages = [
+        "In just six months, you’ve become the most important person in my life—and I’m so grateful for you.",
+        "You’re the person I can bring every version of myself to, and that means more to me than I can say.",
+        "The way you make space for me and give me your time makes me feel truly seen and valued.",
+        "Six months may sound short, but our friendship has already given me so many moments I’ll always treasure.",
+        "Thank you for being my safe place, my favorite person to talk to, and such a wonderful friend.",
+        "I hope this new year gives back all the kindness, warmth, and happiness you bring into my life.",
+        "Happy New Year, Geetanjali. I’m so lucky we found each other, and I can’t wait for more memories with you."
+      ];
+
+      let currentMessage = 0;
+      const messageElement = document.querySelector("#message");
+      const countElement = document.querySelector("#message-count");
+      const nextButton = document.querySelector("#next-message");
+      const choiceButtons = document.querySelector("#choice-buttons");
+
+      function showMessage(message) {
+        messageElement.textContent = message;
+        messageElement.style.animation = "none";
+        void messageElement.offsetWidth;
+        messageElement.style.animation = "";
+      }
+
+      nextButton.addEventListener("click", () => {
+        if (currentMessage < messages.length - 1) {
+          currentMessage += 1;
+          showMessage(messages[currentMessage]);
+          countElement.textContent = `${currentMessage + 1} of ${messages.length}`;
+          return;
+        }
+
+        showMessage("Will you be my best friend forever?");
+        countElement.textContent = "One last question";
+        nextButton.hidden = true;
+        choiceButtons.hidden = false;
+      });
+
+      document.querySelector("#yes-button").addEventListener("click", () => {
+        showMessage("Yay! Best friends forever it is—here’s to all the laughs, late-night talks, and lovely memories still waiting for us. 💛");
+        countElement.hidden = true;
+        choiceButtons.hidden = true;
+      });
+
+      document.querySelector("#no-button").addEventListener("click", () => {
+        showMessage("You don't have any option because you can't find a better friend than me. 😁");
+        countElement.hidden = true;
+        choiceButtons.hidden = true;
+      });
+    </script>
+  </body>
+</html>
